@@ -1,7 +1,7 @@
 import { ReactTyped } from "react-typed";
 import profile from "/assets/images/profile.png";
 import badge from "/assets/images/all-in-open-source-contributor.png";
-import resume from "/assets/docs/cv_tonybnya.pdf";
+import resume from "/assets/docs/cv_tonybnya_swe.pdf";
 import Button from "./Button";
 import Social from "./Social";
 // Design test: the Event Horizon black hole is parked; Pin UI's Desk Computer takes the hero slot.
@@ -63,8 +63,8 @@ const Intro = () => {
           • PhD-level research system (Canada): glossary app with 90% approval
           <br />
           • Local business results: +20% bookings · +35% conversion
-          <br />
-          • I ship faster with AI: sharper code, cleaner delivery, zero fluff
+          <br />• I ship faster with AI: sharper code, cleaner delivery, zero
+          fluff
         </p>
 
         <div className="flex gap-2 py-4">
